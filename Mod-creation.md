@@ -10,3 +10,14 @@ In folder of your mod, create file `info.json` with data for your mod
 }
 ```
 Also create `main.lua` in this folder, it will be entry point
+Structure should be something like this (regarding the game folder)
+```ascii
+BepInEx/
+├─ plugins/
+│  ├─ HarmonyLua/
+│  │  ├─ Mods/
+│  │  │  ├─ Your Mod/
+│  │  │  │  ├─ info.json
+│  │  │  │  ├─ main.lua
+
+```
