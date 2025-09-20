@@ -23,11 +23,11 @@ BepInEx/
 ```
 
 # How to write code? 
-For writing code firstly you need to download IDE --- program for coding, technically you can do it in notepad, but it's not best option
-You can choose any, but I would recommend to use any of this:
-    1. Visual studio (universal, works with any language, for Lua it has [Lua](https://marketplace.visualstudio.com/items?itemName=sumneko.lua) and [EmmyLua](https://marketplace.visualstudio.com/items?itemName=tangzx.emmylua) extensions)
-    2. Sublime Text (works really fast, but not so universal as Visual Studio)
-    3. Notepad++ (doesn't have lot of things, but faster than any others, good for quick editing)
+For writing code firstly you need to download IDE --- program for coding, technically you can do it in notepad, but it's not best option<br>
+You can choose any, but I would recommend to use any of this:<br>
+    1. Visual studio (universal, works with any language, for Lua it has [Lua](https://marketplace.visualstudio.com/items?itemName=sumneko.lua) and [EmmyLua](https://marketplace.visualstudio.com/items?itemName=tangzx.emmylua) extensions)<br>
+    2. Sublime Text (works really fast, but not so universal as Visual Studio)<br>
+    3. Notepad++ (doesn't have lot of things, but faster than any others, good for quick editing)<br>
 
 After installing IDE, write Lua code using HarmonyLua instructions and Lua syntax<br>
 For learning Lua use Google
