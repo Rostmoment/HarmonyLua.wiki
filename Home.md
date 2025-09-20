@@ -1,3 +1,4 @@
-Welcome to the HarmonyLua wiki!
+Welcome to the HarmonyLua wiki!<br>
 This page contains not lots of, but useful information
 
+[How to intall HarmonyLua or mods for it](https://github.com/Rostmoment/HarmonyLua/wiki/Installing)
