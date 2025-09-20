@@ -9,7 +9,7 @@ In folder of your mod, create file `info.json` with data for your mod
  "Version": "0.1" 
 }
 ```
-Also create `main.lua` in this folder, it will be entry point
+Also create `main.lua` in this folder, it will be entry point<br>
 Structure should be something like this (regarding the game folder)
 ```ascii
 BepInEx/
