@@ -1,4 +1,4 @@
-# Where to create mod
+# How to create mod
 Inside your HarmonyLua there is "mods" folder, create folder of your mod in this folder<br>
 In folder of your mod, create file `info.json` with data for your mod
 ```json
