@@ -9,6 +9,12 @@ In folder of your mod, create file `info.json` with data for your mod
  "Version": "0.1" 
 }
 ```
+What this values mean?<br>
+    * Author - author of mod<br>
+    * Name - name of your mod<br>
+    * GUID - unique id of your mod<br>
+    * Version - version of your mod<br>
+
 Also create `main.lua` in this folder, it will be entry point<br>
 Structure should be something like this (regarding the game folder)
 ```ascii
