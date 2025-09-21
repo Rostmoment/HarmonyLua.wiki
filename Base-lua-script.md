@@ -24,7 +24,9 @@ end
     -Basic usage: initialising variables, preparing data, configuring the environment<br>
 
 `Start`:<br>
-    -When called: only on the first frame, before the first `Update` call<br>
+    
+***
+-When called: only on the first frame, before the first `Update` call<br>
     -Basic usage: configuring objects, launching logic that should be executed once<br>
 
 `Update`:<br>
